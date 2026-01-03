@@ -1,0 +1,24 @@
+{% extends "expenses/base.html" %}
+{% load static %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<div style="display: flex; justify-content: center; align-items: center; margin-top: 5px;" >
+    <h1>Daily Expense Tracker</h1>
+    </div>
+    <div style="display: flex; justify-content: center; align-items: center; margin-top: 5px;" >
+    <p>Track, analyze and manage your daily expenses</p>
+</div>
+    <div style="display: flex; justify-content: center; align-items: center; margin-top: 5px;">
+    <img src="{% static 'images/home.jpg' %}" width="150" height="150" alt="Expense Tracker">
+</div>
+
+    <br><br>
+
+    <a href="/expenses/dashboard/">
+        <div style="display: flex; justify-content: center; align-items: center; margin-top: 40px;" >
+        <button style="padding: 10px 10px;" >Go to Dashboard</button>
+        </div>
+    </a>
+{% endblock %}

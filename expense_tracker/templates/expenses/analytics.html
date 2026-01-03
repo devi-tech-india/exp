@@ -1,0 +1,21 @@
+{% extends "expenses/base.html" %}
+
+{% block title %}Analytics{% endblock %}
+
+{% block content %}
+<h2>Expense Analytics</h2>
+
+<div style="display: flex; justify-content: space-around; margin-top: 20px;">
+
+    <div style="text-align: center;">
+        <h3>Category-wise Expenses</h3>
+        <img src="{{ category_chart }}" width="500">
+    </div>
+
+    <div style="text-align: center;">
+        <h3>Payment Mode-wise Expenses</h3>
+        <img src="{{ payment_chart }}" width="500">
+    </div>
+
+</div>
+{% endblock %}

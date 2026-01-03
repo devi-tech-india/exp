@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}Expense Tracker{% endblock %}</title>
+</head>
+
+<body style="font-family: Arial; margin: 40px; background-color:blue">
+
+    <!-- NAVIGATION BAR -->
+    <div style="margin-bottom: 20px;">
+        <a href="/" style="margin-right: 15px;">Home</a>
+        <a href="/expenses/add/" style="margin-right: 15px;">Add Expense</a>
+        <a href="/expenses/list/" style="margin-right: 15px;">View Expenses</a>
+        <a href="/expenses/dashboard/" style="margin-right: 15px;">Dashboard</a>    
+        <a href="/expenses/analytics/">Analytics</a>
+    </div>
+
+    <hr>
+
+    <!-- PAGE CONTENT -->
+    {% block content %}
+    {% endblock %}
+
+</body>
+</html>
